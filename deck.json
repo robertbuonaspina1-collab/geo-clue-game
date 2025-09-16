@@ -1,0 +1,218 @@
+[
+  {
+    "id": "berimbau_pernambuco",
+    "type": "region",
+    "answer": {
+      "lat": -8.00889,
+      "lon": -34.85528,
+      "country_iso2": "BR",
+      "country_iso3": "BRA",
+      "country_names": ["Brazil", "Brasil"],
+      "region_iso_3166_2": "BR-PE",
+      "region_names": ["Pernambuco", "PE", "Estado de Pernambuco", "Northeast Brazil"],
+      "admin_hint": "Northeast region",
+      "place_name": "Olinda Historic Center"
+    },
+    "clues": [
+      {
+        "kind": "image",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Capoeira-three-berimbau-one-pandeiro.jpg",
+        "alt": "Capoeira players performing with three berimbau instruments and one pandeiro.",
+        "credit_text": "Sam Fentress, CC BY‑SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+      },
+      {
+        "kind": "audio",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Toque-de-angola.ogg",
+        "title": "Berimbau solo (Toque de Angola)",
+        "credit_text": "Public domain"
+      },
+      {
+        "kind": "description",
+        "text": "This musical bow is associated with Afro‑Brazilian capoeira. Its resonant steel string and gourd resonator produce hypnotic rhythms used to accompany martial dance. The instrument is part of northeastern Brazil’s cultural heritage."
+      }
+    ],
+    "metadata": {
+      "artifact_name": "Berimbau",
+      "instrument_family": "Chordophone",
+      "cuisine": "Moqueca capixaba",
+      "architectural_style": "Azulejo facade",
+      "era": "Nineteenth century",
+      "tags": ["Brazil", "Northeast", "music", "instrument"]
+    },
+    "accepted_answers": {
+      "countries": ["Brazil", "Brasil", "BRA"],
+      "regions": ["Pernambuco", "PE", "Estado de Pernambuco", "Northeast Brazil"],
+      "places": ["Olinda", "Olinda Historic Center"]
+    }
+  },
+  {
+    "id": "shibuya_crossing",
+    "type": "point_of_interest",
+    "answer": {
+      "lat": 35.658333,
+      "lon": 139.700000,
+      "country_iso2": "JP",
+      "country_iso3": "JPN",
+      "country_names": ["Japan", "Nippon"],
+      "region_iso_3166_2": "JP-13",
+      "region_names": ["Tokyo", "Tōkyō-to", "Tokyo Metropolis"],
+      "place_name": "Shibuya Crossing"
+    },
+    "clues": [
+      {
+        "kind": "image",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Shibuya_Crossing_at_night.jpg",
+        "alt": "Shibuya Crossing crowded with pedestrians and illuminated billboards at night.",
+        "credit_text": "Douglas P. Perkins, CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/deed.en"
+      },
+      {
+        "kind": "youtube",
+        "url": "https://www.youtube.com/watch?v=_bYfTSHo5lk",
+        "start": 30,
+        "end": 60,
+        "title": "Time‑lapse of Shibuya Crossing",
+        "credit_text": "Travel Vlogger"
+      },
+      {
+        "kind": "description",
+        "text": "This famous intersection in central Tokyo sees thousands of people crossing in all directions when the lights change. Surrounded by neon signs and giant screens, it is a symbol of Japan’s bustling capital and youth culture."
+      }
+    ],
+    "metadata": {
+      "artifact_name": "Scramble crossing",
+      "instrument_family": "N/A",
+      "cuisine": "Sushi",
+      "architectural_style": "Urban neon canyon",
+      "era": "Twenty‑first century",
+      "tags": ["Japan", "Tokyo", "city", "intersection"]
+    },
+    "accepted_answers": {
+      "countries": ["Japan", "Nippon", "JPN"],
+      "regions": ["Tokyo", "Tōkyō-to", "Tokyo Metropolis"],
+      "places": ["Shibuya Crossing", "Shibuya Scramble", "Shibuya"]
+    }
+  },
+  {
+    "id": "great_pyramid",
+    "type": "point_of_interest",
+    "answer": {
+      "lat": 29.979167,
+      "lon": 31.134167,
+      "country_iso2": "EG",
+      "country_iso3": "EGY",
+      "country_names": ["Egypt", "Arab Republic of Egypt"],
+      "region_iso_3166_2": "EG-GZ",
+      "region_names": ["Giza Governorate"],
+      "place_name": "Great Pyramid of Giza"
+    },
+    "clues": [
+      {
+        "kind": "image",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Great_Pyramid_of_Giza.jpg",
+        "alt": "The Great Pyramid of Giza rising above the desert under a blue sky.",
+        "credit_text": "kallerna, CC BY‑SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en"
+      },
+      {
+        "kind": "description",
+        "text": "Built over 4,500 years ago, this monumental tomb is the last surviving wonder of the ancient world. Originally clad in polished limestone, its massive stone blocks align with the cardinal points."
+      }
+    ],
+    "metadata": {
+      "artifact_name": "Khufu’s pyramid",
+      "instrument_family": "N/A",
+      "cuisine": "Ful medames",
+      "architectural_style": "Old Kingdom Egyptian",
+      "era": "Third millennium BCE",
+      "tags": ["Egypt", "ancient", "pyramid"]
+    },
+    "accepted_answers": {
+      "countries": ["Egypt", "Arab Republic of Egypt", "EGY"],
+      "regions": ["Giza Governorate", "Giza"],
+      "places": ["Great Pyramid of Giza", "Khufu’s pyramid", "Pyramid of Khufu"]
+    }
+  },
+  {
+    "id": "cn_tower",
+    "type": "point_of_interest",
+    "answer": {
+      "lat": 43.642556,
+      "lon": -79.387083,
+      "country_iso2": "CA",
+      "country_iso3": "CAN",
+      "country_names": ["Canada"],
+      "region_iso_3166_2": "CA-ON",
+      "region_names": ["Ontario", "ON"],
+      "place_name": "CN Tower"
+    },
+    "clues": [
+      {
+        "kind": "image",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/CN_Tower.jpg",
+        "alt": "Tall communications tower with a circular observation deck dominating the Toronto skyline.",
+        "credit_text": "Local hero, public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "kind": "description",
+        "text": "Once the world’s tallest free‑standing structure, this landmark in Toronto offers panoramic views from its SkyPod. Its glass floor and EdgeWalk thrill visitors high above Lake Ontario."
+      }
+    ],
+    "metadata": {
+      "artifact_name": "Communications tower",
+      "instrument_family": "N/A",
+      "cuisine": "Poutine",
+      "architectural_style": "Brutalist communications tower",
+      "era": "1970s",
+      "tags": ["Canada", "tower", "Toronto"]
+    },
+    "accepted_answers": {
+      "countries": ["Canada", "CAN"],
+      "regions": ["Ontario", "ON"],
+      "places": ["CN Tower", "Canadian National Tower"]
+    }
+  },
+  {
+    "id": "sofia_cathedral",
+    "type": "region",
+    "answer": {
+      "lat": 42.700000,
+      "lon": 23.333333,
+      "country_iso2": "BG",
+      "country_iso3": "BGR",
+      "country_names": ["Bulgaria", "Republic of Bulgaria"],
+      "region_iso_3166_2": "BG-22",
+      "region_names": ["Sofia City Province", "Sofia", "Sofia City"],
+      "admin_hint": "Western Bulgaria",
+      "place_name": "St. Alexander Nevsky Cathedral"
+    },
+    "clues": [
+      {
+        "kind": "image",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Bulgaria-Alexander_Nevsky-04.JPG",
+        "alt": "Ornate domed cathedral with gold crosses and green and beige stone in Sofia.",
+        "credit_text": "www.vacacionesbulgaria.com, CC BY‑SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+      },
+      {
+        "kind": "description",
+        "text": "This Orthodox cathedral, with its gilded domes and vast interior, commemorates Russian soldiers who died in the Russo‑Turkish War. It dominates the skyline of Bulgaria’s capital and serves as its primary symbol."
+      }
+    ],
+    "metadata": {
+      "artifact_name": "Alexander Nevsky Cathedral",
+      "instrument_family": "N/A",
+      "cuisine": "Banitsa",
+      "architectural_style": "Neo‑Byzantine",
+      "era": "Early twentieth century",
+      "tags": ["Bulgaria", "cathedral", "Sofia"]
+    },
+    "accepted_answers": {
+      "countries": ["Bulgaria", "Republic of Bulgaria", "BGR"],
+      "regions": ["Sofia City Province", "Sofia", "Sofia City"],
+      "places": ["St. Alexander Nevsky Cathedral", "Alexander Nevsky Cathedral", "Nevsky Cathedral"]
+    }
+  }
+]

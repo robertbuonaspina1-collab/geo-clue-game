@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geo Clue Game</title>
+  <!-- Tailwind via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- MapLibre GL CSS -->
+  <link
+    href="https://unpkg.com/maplibre-gl@3.3.0/dist/maplibre-gl.css"
+    rel="stylesheet"
+  />
+</head>
+<body class="h-screen w-screen">
+  <div id="root" class="h-full w-full"></div>
+  <!-- Babel Standalone to compile JSX at runtime -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <!-- React and ReactDOM UMD bundles (must be loaded before the app) -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <!-- MapLibre GL UMD bundle -->
+  <script src="https://unpkg.com/maplibre-gl@3.3.0/dist/maplibre-gl.js"></script>
+  <!-- The application code compiled by Babel in the browser.  We use
+       text/babel so that Babel automatically transpiles the JSX into
+       plain JavaScript.  React, ReactDOM and MapLibre are provided by
+       the UMD bundles above. -->
+  <script type="text/babel" data-presets="env,react" src="./game.js"></script>
+</body>
+</html>
